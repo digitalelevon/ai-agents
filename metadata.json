@@ -1,0 +1,7 @@
+{
+  "name": "Mercado Gadgets Voice Assistant",
+  "description": "A voice-enabled shopping assistant for Mercado Gadgets, Calicut. Talk to Sinan to buy headphones and watches using pure Malayalam.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
